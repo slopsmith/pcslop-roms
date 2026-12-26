@@ -1,6 +1,6 @@
 # pcslop-roms
 
-Firmware images for the boards that [pcslop](https://github.com/slopsmith/pcslop) emulates.
+Firmware images for the boards and cards that [pcslop](https://github.com/slopsmith/pcslop) emulates.
 
 Clone this repository into pcslop's ROM folder:
 
@@ -12,8 +12,9 @@ git clone https://github.com/slopsmith/pcslop-roms ~/Library/Application\ Suppor
 
 The images belong to their vendors. They are not covered by pcslop's license.
 
-| File | Board | Version | SHA-256 |
+| File | Hardware | Version | SHA-256 |
 | --- | --- | --- | --- |
 | `boards/asus-p4b/1012.bin` | ASUS P4B (i845, Socket 478) | Award 6.00PG, 1012 | `a48f15af3be1753b8fdd7942172f602d45ddca43ec2bd5a6625567b8adae776d` |
+| `video/ati-radeon-9700-pro/ATI.9700NP.128.Infineon.021216.rom` | ATI Radeon 9700 Pro 128 MB | 2002-12-16 | `b5f2cc06a65df77736deabc7a4266c40aaf45b8cf5eb9730945ed347f2c6d514` |
 
 Apple's SMC key does not belong here.
