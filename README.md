@@ -14,6 +14,7 @@ The images belong to their vendors. They are not covered by pcslop's license.
 
 | File | Hardware | Version | SHA-256 |
 | --- | --- | --- | --- |
+| `boards/abit-bp6/RU.bin` | ABIT BP6 (i440BX, dual Socket 370) | Award 4.51PG, RU | `6aa88d185cfee0d7ca4f45404464feaef5ef2165f3cd65adc34ed7d43d94f640` |
 | `boards/asus-a7v133/1009.bin` | ASUS A7V133 (VIA KT133A, Socket A) | Award Medallion 6.0, 1009 | `8848137ecfb02ac8ce40952ed7baf573b05715523ea639bf7c7a9c42f73da8f2` |
 | `boards/asus-p3b-f/1008.004.bin` | ASUS P3B-F (i440BX, Slot 1) | Award Medallion 6.0, 1008 beta 004 | `423abf7157c8a04f0922c0a1b44fee87575e21bfa201111aeb5ace94db1e923c` |
 | `boards/asus-p4b/1012.bin` | ASUS P4B (i845, Socket 478) | Award 6.00PG, 1012 | `a48f15af3be1753b8fdd7942172f602d45ddca43ec2bd5a6625567b8adae776d` |
