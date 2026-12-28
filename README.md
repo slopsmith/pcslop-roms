@@ -25,5 +25,6 @@ The images belong to their vendors. They are not covered by pcslop's license.
 | `boards/sony-pcv-rx360ds/1004.bin` | Sony VAIO PCV-RX360DS (ASUS CUSL-LV, i815E, Socket 370) | Award Medallion 6.0, 1004 | `11d251282194fab15fb133e4c538bc620a6090137c95cbf2201a553d72c7b0c3` |
 | `video/ati-radeon-9700-pro/ATI.9700NP.128.Infineon.021216.rom` | ATI Radeon 9700 Pro 128 MB | 2002-12-16 | `b5f2cc06a65df77736deabc7a4266c40aaf45b8cf5eb9730945ed347f2c6d514` |
 | `video/ati-radeon-x1600/Sapphire.X1600Pro.256.Hynix25_060112.rom` | Sapphire Radeon X1600 Pro 256 MB | 2006-01-12 | `50cf8f81052d289476d24c5d744b84ff5f3f4a615d265ce81fe7cd52b7b7b54a` |
+| `video/nvidia-geforce3/VisionTek.GeForce3.3.20.00.10.02.rom` | VisionTek GeForce 3 64 MB | 3.20.00.10.02 | `3d87adf924e694769696f874503256845d5ed214f74c920e994dff618b6a630c` |
 
 Apple's SMC key does not belong here.
